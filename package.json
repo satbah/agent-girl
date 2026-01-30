@@ -1,0 +1,16 @@
+{
+  "name": "agent-girl",
+  "version": "0.1.0",
+  "description": "A Tauri desktop character application",
+  "scripts": {
+    "tauri": "tauri",
+    "tauri:dev": "tauri dev",
+    "tauri:build": "tauri build"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2"
+  }
+}
