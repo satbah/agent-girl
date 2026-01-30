@@ -10,6 +10,9 @@ src-tauri/target/
 src-tauri/Cargo.lock
 src-tauri/gen/
 
+# TypeScript compiled output
+src/main.js
+
 # OS
 .DS_Store
 Thumbs.db
